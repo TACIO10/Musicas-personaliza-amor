@@ -74,7 +74,7 @@ export default function Home() {
         <div className="hero-copy">
           <div className="status-pill"><span /> Sua história já está em nossas mãos</div>
           <p className="kicker">Um presente que ninguém mais poderia dar</p>
-          <h1>Sua história.<br />A música <em>de vocês.</em></h1>
+          <h1>Transforme a história de vocês em uma <em>música exclusiva</em>, criada para emocionar desde o primeiro verso.</h1>
           <p className="hero-text">
             Cada detalhe que você compartilhou vai se transformar em uma canção única — feita para arrepiar, emocionar e ser ouvida para sempre.
           </p>
