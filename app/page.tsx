@@ -108,9 +108,9 @@ export default function Home() {
         <div className="audio-disc" aria-hidden="true"><span>♪</span></div>
         <div className="audio-content">
           <p className="kicker">Uma história real transformada em canção</p>
-          <h2>Ouça “O Café Que Tudo Mudou”</h2>
+          <h2>História de Luara e Gabriel</h2>
           <p>Este é um exemplo de como lembranças, detalhes e sentimentos podem ganhar vida em uma música criada especialmente para contar uma história.</p>
-          <audio controls preload="metadata" aria-label="Ouvir a música O Café Que Tudo Mudou">
+          <audio controls preload="metadata" aria-label="Ouvir a história de Luara e Gabriel">
             <source src="/o-cafe-que-tudo-mudou.mp3" type="audio/mpeg" />
             Seu navegador não consegue reproduzir este áudio.
           </audio>
