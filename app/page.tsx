@@ -70,14 +70,6 @@ export default function Home() {
 
   return (
     <main>
-      <nav className="nav" aria-label="Navegação principal">
-        <a className="brand" href="#top" aria-label="Nossa Canção, início">
-          <span className="brand-mark">♪</span>
-          <span>Nossa Canção</span>
-        </a>
-        <a className="nav-link" href="#planos">Ver planos <span>↓</span></a>
-      </nav>
-
       <section className="hero" id="top">
         <div className="hero-copy">
           <div className="status-pill"><span /> Sua história já está em nossas mãos</div>
