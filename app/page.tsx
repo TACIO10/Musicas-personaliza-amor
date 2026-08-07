@@ -79,7 +79,7 @@ export default function Home() {
             Cada detalhe que você compartilhou vai se transformar em uma canção única — feita para arrepiar, emocionar e ser ouvida para sempre.
           </p>
           <div className="hero-actions">
-            <a className="button primary" href="#planos">Escolher meu plano <span>→</span></a>
+            <a className="button primary" href="#exemplo">Ouvir música de exemplo <span>▶</span></a>
             <a className="text-link" href="#imagine"><span className="play">▶</span> Imagine esse momento</a>
           </div>
           <div className="trust-row">
@@ -101,6 +101,19 @@ export default function Home() {
           </div>
           <div className="floating-note">♫</div>
           <div className="floating-card"><span>♡</span><div><b>Criada do zero</b><small>Exclusiva para vocês</small></div></div>
+        </div>
+      </section>
+
+      <section className="audio-example section-pad" id="exemplo">
+        <div className="audio-disc" aria-hidden="true"><span>♪</span></div>
+        <div className="audio-content">
+          <p className="kicker">Uma história real transformada em canção</p>
+          <h2>Ouça “O Café Que Tudo Mudou”</h2>
+          <p>Este é um exemplo de como lembranças, detalhes e sentimentos podem ganhar vida em uma música criada especialmente para contar uma história.</p>
+          <audio controls preload="metadata" aria-label="Ouvir a música O Café Que Tudo Mudou">
+            <source src="/o-cafe-que-tudo-mudou.mp3" type="audio/mpeg" />
+            Seu navegador não consegue reproduzir este áudio.
+          </audio>
         </div>
       </section>
 
