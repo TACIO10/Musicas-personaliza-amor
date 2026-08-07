@@ -200,7 +200,7 @@ export default function Home() {
 
       <section className="final-cta section-pad" id="finalizar">
         <div className="music-line">♪ <i/> ♫ <i/> ♪</div>
-        <p className="kicker">Sua escolha está quase pronta</p>
+        <p className="kicker">Sua música personalizada vai ficar pronta</p>
         <h2>Uma história como a de vocês<br />merece ser <em>ouvida para sempre.</em></h2>
         <p>Você escolheu o <strong>Plano {selectedPlan}</strong>. Clique abaixo para seguir para a finalização do seu presente.</p>
         <a className="button primary large" href="#planos">Finalizar meu pedido <span>→</span></a>
