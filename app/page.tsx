@@ -5,7 +5,7 @@ import { useState } from "react";
 const plans = [
   {
     name: "Essencial",
-    price: "67",
+    price: "29,90",
     eyebrow: "Para quem pode esperar",
     delivery: "até 5 dias",
     features: ["Música personalizada", "Letra exclusiva", "Download em MP3"],
@@ -13,7 +13,7 @@ const plans = [
   },
   {
     name: "Emoção",
-    price: "97",
+    price: "67",
     eyebrow: "Para surpreender logo",
     delivery: "até 24 horas",
     popular: true,
@@ -28,7 +28,7 @@ const plans = [
   },
   {
     name: "Inesquecível",
-    price: "147",
+    price: "97",
     eyebrow: "A experiência completa",
     delivery: "até 3 horas",
     features: [
