@@ -117,6 +117,19 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="audio-example audio-example-alt section-pad">
+        <div className="audio-disc" aria-hidden="true"><span>♫</span></div>
+        <div className="audio-content">
+          <p className="kicker">Mais uma história transformada em canção</p>
+          <h2>História de Jéssica e Matheus</h2>
+          <p>Uma música exclusiva criada a partir dos momentos, sentimentos e detalhes que tornaram essa história única.</p>
+          <audio controls preload="metadata" aria-label="Ouvir a história de Jéssica e Matheus">
+            <source src="/escolheria-voce-de-novo.mp3" type="audio/mpeg" />
+            Seu navegador não consegue reproduzir este áudio.
+          </audio>
+        </div>
+      </section>
+
       <section className="already-done">
         <p>Enquanto você chegou até aqui...</p>
         <div className="done-grid">
