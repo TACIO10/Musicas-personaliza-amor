@@ -94,6 +94,14 @@ h1 em,h2 em { color:var(--berry); font-weight:600; }
 .originality { grid-template-columns:1fr; gap:35px; text-align:center; }
 .originality>p { max-width:720px; margin:0 auto; }
 .seal { margin-inline:auto; }
+.faq { background:#fffaf5; }
+.faq-list { width:min(860px,100%); margin:55px auto 0; border-top:1px solid #e4cfca; }
+.faq-item { border-bottom:1px solid #e4cfca; }
+.faq-item summary { list-style:none; cursor:pointer; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:24px 8px; color:var(--ink); font:600 19px/1.35 "Playfair Display",serif; text-align:left; }
+.faq-item summary::-webkit-details-marker { display:none; }
+.faq-item summary i { width:30px; height:30px; flex:0 0 30px; display:grid; place-items:center; border-radius:50%; color:var(--berry); background:#f3dedb; font:400 21px/1 "DM Sans",sans-serif; transition:transform .2s ease; }
+.faq-item[open] summary i { transform:rotate(45deg); }
+.faq-item>p { margin:0; padding:0 58px 24px 8px; color:#766267; font-size:14px; line-height:1.75; text-align:left; }
 .footer { grid-template-columns:1fr; justify-items:center; gap:14px; text-align:center; }
 .footer p:nth-child(2),.footer p:last-child { margin:0; text-align:center; }
 

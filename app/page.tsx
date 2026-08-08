@@ -60,6 +60,29 @@ const steps = [
   ["05", "Você recebe", "A sua música chega pronta dentro do prazo escolhido."],
 ];
 
+const faqs = [
+  ["A música é realmente personalizada?", "Sim. Cada música é criada com base nas informações que você compartilhou durante o quiz: nomes, história, momentos especiais, emoções, mensagem, estilo musical e outros detalhes. A ideia é contar a história de vocês, sem parecer uma música genérica."],
+  ["Posso criar uma música para qualquer pessoa?", "Sim. Pode ser para marido, esposa, namorado(a), noivo(a), alguém que você deseja conquistar ou qualquer pessoa especial — em aniversários, casamentos, pedidos, datas românticas ou simplesmente como surpresa."],
+  ["Preciso saber escrever uma música?", "Não. Você só precisa contar a história e compartilhar os detalhes importantes. Nossa equipe transforma essas informações em uma música personalizada."],
+  ["E se eu não souber exatamente o que colocar na música?", "Sem problema. As respostas do quiz nos ajudam a entender a história, os sentimentos e os momentos que podem fazer parte da canção. Se faltar algum detalhe importante, nossa equipe poderá entrar em contato."],
+  ["Posso escolher o estilo musical e a voz?", "Sim. Durante a personalização, você informa o estilo musical e a voz que deseja, deixando o resultado muito mais próximo do que imaginou."],
+  ["Posso colocar nomes, datas, lugares ou momentos específicos na letra?", "Sim. Você pode incluir nomes, apelidos, datas, viagens, primeiro encontro, casamento, nascimento dos filhos, frases marcantes e outras lembranças. É justamente isso que torna a experiência especial."],
+  ["E se a nossa história tiver muitos detalhes?", "Melhor ainda. Compartilhe os acontecimentos mais importantes. Nossa equipe os utiliza como base para construir uma música coerente e emocionante, priorizando o que melhor representa a história."],
+  ["Quanto tempo demora para minha música ficar pronta?", "O prazo depende do plano escolhido. Cada opção apresenta seu tempo de produção e entrega. Se a música for para uma data próxima, escolha um plano compatível com a urgência."],
+  ["Preciso da música com urgência. É possível?", "Sim. Escolha um dos planos com produção prioritária disponíveis na página. Quanto menor o prazo, maior será a prioridade do pedido."],
+  ["Como vou receber minha música?", "Depois da confirmação do pedido, nossa equipe inicia a produção. Quando estiver finalizada e revisada, a música será enviada dentro do prazo do plano adquirido."],
+  ["Consigo ouvir a música pelo celular?", "Sim. Você receberá a música em formato digital e poderá ouvi-la em dispositivos compatíveis para preparar a sua surpresa."],
+  ["Como posso entregar a música de presente?", "Você decide: durante um jantar, em um aniversário, no casamento ou em um momento inesperado. A forma de apresentar a música pode deixar a experiência ainda mais emocionante."],
+  ["E se algum detalhe precisar ser alterado?", "As possibilidades de alteração ou revisão dependem do plano adquirido. Confira o que está incluído e, se precisar de um ajuste previsto, entre em contato com nossa equipe."],
+  ["E se eu esquecer uma informação importante?", "Se ainda for possível incluir a informação durante a produção, nossa equipe poderá orientar você. Recomendamos revisar as respostas antes de finalizar o pedido."],
+  ["Minha música pode ficar igual à de outra pessoa?", "A proposta é justamente o contrário. Cada criação parte da combinação única de detalhes, momentos e emoções compartilhados por você."],
+  ["Minhas informações ficam seguras?", "As informações do pedido são utilizadas para viabilizar a criação e a entrega da música, conforme os termos e a política de privacidade aplicáveis ao serviço."],
+  ["O pagamento é único ou mensal?", "É uma compra única referente ao plano selecionado. Não se trata de uma assinatura mensal."],
+  ["O pagamento é seguro?", "O pagamento é realizado pela plataforma utilizada no checkout, seguindo os recursos de segurança disponibilizados por ela."],
+  ["Vou ter suporte depois da compra?", "Sim. Após a confirmação do pedido, você terá um canal de contato para questões relacionadas à produção e à entrega da música."],
+  ["E se eu não souber se a pessoa vai gostar?", "É por isso que pedimos tantos detalhes no quiz. Em vez de um presente genérico, você cria algo baseado nas lembranças e nos sentimentos de vocês — para que a pessoa se reconheça dentro da música."],
+];
+
 export default function Home() {
   const [selectedPlan, setSelectedPlan] = useState("Emoção");
 
@@ -214,6 +237,22 @@ export default function Home() {
         <div className="seal">♡<span>100%</span><small>EXCLUSIVA</small></div>
         <div><p className="kicker light">Feito do zero. Feito para vocês.</p><h2>Impossível existir<br />outra música igual.</h2></div>
         <p>Cada verso nasce das informações que você compartilhou. Nenhuma fórmula pronta, nenhum texto genérico — apenas a história de vocês transformada em música.</p>
+      </section>
+
+      <section className="faq section-pad" id="perguntas-frequentes">
+        <div className="section-intro centered">
+          <p className="kicker">Tire suas dúvidas</p>
+          <h2>Perguntas <em>frequentes</em></h2>
+          <p>Tudo o que você precisa saber antes de transformar a história de vocês em música.</p>
+        </div>
+        <div className="faq-list">
+          {faqs.map(([question, answer], index) => (
+            <details className="faq-item" key={question} open={index === 0}>
+              <summary><span>{question}</span><i aria-hidden="true">+</i></summary>
+              <p>{answer}</p>
+            </details>
+          ))}
+        </div>
       </section>
 
       <section className="final-cta section-pad" id="finalizar">
