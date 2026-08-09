@@ -2,6 +2,8 @@ const plans = [
   {
     name: "Essencial",
     price: "29,90",
+    installments: "5",
+    installmentValue: "6,63",
     checkout: "https://lastlink.com/p/C29D814DC/checkout-payment/",
     eyebrow: "Para quem pode esperar",
     delivery: "até 5 dias",
@@ -10,7 +12,9 @@ const plans = [
   },
   {
     name: "Emoção",
-    price: "67",
+    price: "67,00",
+    installments: "12",
+    installmentValue: "6,80",
     checkout: "https://lastlink.com/p/C9DED944A/",
     eyebrow: "Para surpreender logo",
     delivery: "até 24 horas",
@@ -26,7 +30,9 @@ const plans = [
   },
   {
     name: "Inesquecível",
-    price: "97",
+    price: "97,00",
+    installments: "12",
+    installmentValue: "9,84",
     checkout: "https://lastlink.com/p/C55162329/",
     eyebrow: "A experiência completa",
     delivery: "até 3 horas",
@@ -204,7 +210,10 @@ export default function Home() {
               {plan.popular && <div className="popular-tag">★ MAIS ESCOLHIDO</div>}
               <p className="plan-eyebrow">{plan.eyebrow}</p>
               <h3>Plano {plan.name}</h3>
-              <div className="price"><sup>R$</sup><strong>{plan.price}</strong><small>pagamento único</small></div>
+              <div className="price payment-price">
+                <div className="installment-price"><span>{plan.installments}x de</span><strong><small>R$</small>{plan.installmentValue}</strong></div>
+                <p>ou <b>R$ {plan.price}</b> à vista</p>
+              </div>
               <div className="delivery"><span>⚡</span><div><small>Entrega</small><b>{plan.delivery}</b></div></div>
               <ul>{plan.features.map(feature => <li key={feature}><span>✓</span>{feature}</li>)}</ul>
               <a className="button plan-button" href={plan.checkout} target="_blank" rel="noopener noreferrer">{plan.cta} <span>→</span></a>

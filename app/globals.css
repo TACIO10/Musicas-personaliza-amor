@@ -102,6 +102,13 @@ h1 em,h2 em { color:var(--berry); font-weight:600; }
 .faq-item summary i { width:30px; height:30px; flex:0 0 30px; display:grid; place-items:center; border-radius:50%; color:var(--berry); background:#f3dedb; font:400 21px/1 "DM Sans",sans-serif; transition:transform .2s ease; }
 .faq-item[open] summary i { transform:rotate(45deg); }
 .faq-item>p { margin:0; padding:0 58px 24px 8px; color:#766267; font-size:14px; line-height:1.75; text-align:left; }
+.price.payment-price { min-height:94px; display:block; margin:23px 0 20px; }
+.installment-price { display:flex; align-items:baseline; justify-content:center; gap:8px; }
+.installment-price>span { color:#806b70; font-size:16px; font-weight:600; }
+.price.payment-price .installment-price strong { display:flex; align-items:flex-start; gap:4px; font:600 52px/1 "Playfair Display",serif; letter-spacing:-.04em; }
+.price.payment-price .installment-price strong small { margin:7px 0 0; color:var(--ink); font:700 12px/1 "DM Sans",sans-serif; letter-spacing:0; }
+.price.payment-price>p { margin:10px 0 0; color:#9b8588; font-size:13px; }
+.price.payment-price>p b { color:var(--wine); font-size:15px; }
 .footer { grid-template-columns:1fr; justify-items:center; gap:14px; text-align:center; }
 .footer p:nth-child(2),.footer p:last-child { margin:0; text-align:center; }
 
