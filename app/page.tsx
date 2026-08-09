@@ -1,11 +1,8 @@
-"use client";
-
-import { useState } from "react";
-
 const plans = [
   {
     name: "Essencial",
     price: "29,90",
+    checkout: "https://lastlink.com/p/C29D814DC/checkout-payment/",
     eyebrow: "Para quem pode esperar",
     delivery: "até 5 dias",
     features: ["Música personalizada", "Letra exclusiva", "Download em MP3"],
@@ -14,6 +11,7 @@ const plans = [
   {
     name: "Emoção",
     price: "67",
+    checkout: "https://lastlink.com/p/C9DED944A/",
     eyebrow: "Para surpreender logo",
     delivery: "até 24 horas",
     popular: true,
@@ -29,6 +27,7 @@ const plans = [
   {
     name: "Inesquecível",
     price: "97",
+    checkout: "https://lastlink.com/p/C55162329/",
     eyebrow: "A experiência completa",
     delivery: "até 3 horas",
     features: [
@@ -84,13 +83,6 @@ const faqs = [
 ];
 
 export default function Home() {
-  const [selectedPlan, setSelectedPlan] = useState("Emoção");
-
-  function choosePlan(name: string) {
-    setSelectedPlan(name);
-    document.getElementById("finalizar")?.scrollIntoView({ behavior: "smooth" });
-  }
-
   return (
     <main>
       <section className="hero" id="top">
@@ -215,7 +207,7 @@ export default function Home() {
               <div className="price"><sup>R$</sup><strong>{plan.price}</strong><small>pagamento único</small></div>
               <div className="delivery"><span>⚡</span><div><small>Entrega</small><b>{plan.delivery}</b></div></div>
               <ul>{plan.features.map(feature => <li key={feature}><span>✓</span>{feature}</li>)}</ul>
-              <button className="button plan-button" onClick={() => choosePlan(plan.name)}>{plan.cta} <span>→</span></button>
+              <a className="button plan-button" href={plan.checkout} target="_blank" rel="noopener noreferrer">{plan.cta} <span>→</span></a>
               <small className="secure">⌾ Compra segura • Música exclusiva</small>
             </article>
           ))}
@@ -259,8 +251,8 @@ export default function Home() {
         <div className="music-line">♪ <i/> ♫ <i/> ♪</div>
         <p className="kicker">Sua música personalizada vai ficar pronta</p>
         <h2>Uma história como a de vocês<br />merece ser <em>ouvida para sempre.</em></h2>
-        <p>Você escolheu o <strong>Plano {selectedPlan}</strong>. Clique abaixo para seguir para a finalização do seu presente.</p>
-        <a className="button primary large" href="#planos">Finalizar meu pedido <span>→</span></a>
+        <p>Escolha o plano ideal para a sua surpresa e siga para o pagamento seguro.</p>
+        <a className="button primary large" href="#planos">Escolher meu plano <span>→</span></a>
         <small>♡ Feito com carinho para emocionar alguém especial</small>
       </section>
 
