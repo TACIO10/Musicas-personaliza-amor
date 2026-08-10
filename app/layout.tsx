@@ -30,6 +30,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           data-utmify-prevent-xcod-sck=""
           data-utmify-prevent-subids=""
         />
+        <script
+          data-goatcounter="https://amor.goatcounter.com/count"
+          async
+          src="https://gc.zgo.at/count.js"
+        />
       </head>
       <body>{children}</body>
     </html>
