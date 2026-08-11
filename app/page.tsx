@@ -83,6 +83,36 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="delivery-process" aria-labelledby="como-receber">
+        <div className="section-heading">
+          <p>Depois da compra</p>
+          <h2 id="como-receber">Como você vai receber <em>sua música</em></h2>
+          <span>Do primeiro contato até a entrega, acompanhamos cada detalhe para que a música conte a história de vocês.</span>
+        </div>
+        <div className="process-steps">
+          <article>
+            <b>01</b>
+            <h3>Compra confirmada</h3>
+            <p>Assim que o pagamento for confirmado, nosso time entrará em contato com você.</p>
+          </article>
+          <article>
+            <b>02</b>
+            <h3>Confirmamos os detalhes</h3>
+            <p>Vamos revisar as informações enviadas na avaliação anterior e perguntar se você deseja acrescentar mais algum detalhe especial.</p>
+          </article>
+          <article>
+            <b>03</b>
+            <h3>Criamos sua música</h3>
+            <p>Com tudo confirmado, começamos o processo de criação da sua música personalizada.</p>
+          </article>
+          <article>
+            <b>04</b>
+            <h3>Entrega direta para você</h3>
+            <p>Quando estiver pronta, sua música será enviada diretamente pelo WhatsApp ou pelo e-mail.</p>
+          </article>
+        </div>
+      </section>
+
       <section className="faq" id="perguntas-frequentes">
         <div className="section-heading">
           <p>Tire suas dúvidas</p>
