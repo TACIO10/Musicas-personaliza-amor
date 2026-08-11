@@ -1,17 +1,17 @@
 const plans = [
   {
     name: "Essencial", price: "29,90", installments: "5", installmentValue: "6,63",
-    checkout: "https://lastlink.com/p/C29D814DC/checkout-payment/", eyebrow: "Para quem pode esperar", delivery: "até 5 dias",
+    checkout: "https://lastlink.com/p/C29D814DC/checkout-payment/", event: "checkout-plano-essencial-29-90", eventTitle: "Clique no Plano Essencial — R$ 29,90", eyebrow: "Para quem pode esperar", delivery: "até 5 dias",
     features: ["Música personalizada", "Letra exclusiva", "Download em MP3"], cta: "ESCOLHER PLANO ESSENCIAL",
   },
   {
     name: "Emoção", price: "67,00", installments: "12", installmentValue: "6,80",
-    checkout: "https://lastlink.com/p/C9DED944A/", eyebrow: "Para surpreender logo", delivery: "até 24 horas", popular: true,
+    checkout: "https://lastlink.com/p/C9DED944A/", event: "checkout-plano-emocao-67", eventTitle: "Clique no Plano Emoção — R$ 67,00", eyebrow: "Para surpreender logo", delivery: "até 24 horas", popular: true,
     features: ["Tudo do Plano Essencial", "Prioridade na produção", "Duas versões da música", "Página exclusiva para compartilhar", "Atendimento prioritário"], cta: "QUERO SURPREENDER EM 24H",
   },
   {
     name: "Inesquecível", price: "97,00", installments: "12", installmentValue: "9,84",
-    checkout: "https://lastlink.com/p/C55162329/", eyebrow: "A experiência completa", delivery: "até 3 horas",
+    checkout: "https://lastlink.com/p/C55162329/", event: "checkout-plano-inesquecivel-97", eventTitle: "Clique no Plano Inesquecível — R$ 97,00", eyebrow: "A experiência completa", delivery: "até 3 horas",
     features: ["Tudo do Plano Emoção", "PDF premium da letra", "Revisões previstas no plano", "Atendimento prioritário", "Experiência completa para presentear"], cta: "QUERO A MELHOR EXPERIÊNCIA",
   },
 ];
@@ -59,7 +59,15 @@ export default function Home() {
               </div>
               <div className="delivery"><span>⚡</span><div><small>Entrega</small><b>{plan.delivery}</b></div></div>
               <ul>{plan.features.map((feature) => <li key={feature}><span>✓</span>{feature}</li>)}</ul>
-              <a className="checkout-button" href={plan.checkout} target="_blank" rel="noopener noreferrer">{plan.cta}<span>→</span></a>
+              <a
+                className="checkout-button"
+                href={plan.checkout}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-goatcounter-click={plan.event}
+                data-goatcounter-title={plan.eventTitle}
+                data-goatcounter-no-session="1"
+              >{plan.cta}<span>→</span></a>
               <small className="secure">🔒 Pagamento seguro</small>
             </article>
           ))}
