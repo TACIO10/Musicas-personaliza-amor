@@ -77,6 +77,29 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="testimonials" aria-labelledby="depoimentos">
+        <div className="section-heading">
+          <p>Histórias reais</p>
+          <h2 id="depoimentos">Veja quem já viveu <em>essa emoção</em></h2>
+          <span>Mensagens de clientes depois de presentearem alguém especial com uma música personalizada.</span>
+        </div>
+        <p className="swipe-hint" aria-hidden="true">Arraste para o lado para ver mais <span>→</span></p>
+        <div className="testimonials-track">
+          <figure className="testimonial-card">
+            <img src="depoimentos/depoimento-camila.png" alt="Depoimento de Camila sobre sua música personalizada" loading="lazy" />
+            <figcaption>“Ficou muito mais linda do que eu imaginava.”</figcaption>
+          </figure>
+          <figure className="testimonial-card">
+            <img src="depoimentos/depoimento-juliana.png" alt="Depoimento de Juliana sobre a música tocada em seu casamento" loading="lazy" />
+            <figcaption>“Foi o momento mais especial do casamento.”</figcaption>
+          </figure>
+          <figure className="testimonial-card">
+            <img src="depoimentos/depoimento-sabrina.png" alt="Depoimento de Sabrina sobre a reação ao receber a música" loading="lazy" />
+            <figcaption>“Foi o presente mais emocionante que já dei.”</figcaption>
+          </figure>
+        </div>
+      </section>
+
       <section className="guarantee">
         <div className="guarantee-seal"><b>30</b><span>DIAS</span></div>
         <div>
