@@ -1,18 +1,18 @@
 const plans = [
   {
     name: "Essencial", price: "29,90", installments: "5", installmentValue: "6,63",
-    checkout: "https://lastlink.com/p/C29D814DC/checkout-payment/", event: "checkout-plano-essencial-29-90", eventTitle: "Clique no Plano Essencial — R$ 29,90", eyebrow: "Para quem pode esperar", delivery: "até 5 dias",
-    features: ["Música personalizada", "Letra exclusiva", "Download em MP3"], cta: "ESCOLHER PLANO ESSENCIAL",
+    checkout: "https://lastlink.com/p/C29D814DC/checkout-payment/", event: "checkout-plano-essencial-29-90", eventTitle: "Clique no Plano Essencial — R$ 29,90", eyebrow: "Para quem pode esperar", delivery: "ATÉ 5 DIAS",
+    features: ["Música criada com a história de vocês", "Letra 100% exclusiva e personalizada", "Nome e momentos especiais na canção", "Arquivo em MP3 para ouvir e guardar"], cta: "ESCOLHER PLANO ESSENCIAL",
   },
   {
     name: "Emoção", price: "67,00", installments: "12", installmentValue: "6,80",
-    checkout: "https://lastlink.com/p/C9DED944A/", event: "checkout-plano-emocao-67", eventTitle: "Clique no Plano Emoção — R$ 67,00", eyebrow: "Para surpreender logo", delivery: "até 24 horas", popular: true,
-    features: ["Tudo do Plano Essencial", "Prioridade na produção", "Duas versões da música", "Página exclusiva para compartilhar", "Atendimento prioritário"], cta: "QUERO SURPREENDER EM 24H",
+    checkout: "https://lastlink.com/p/C9DED944A/", event: "checkout-plano-emocao-67", eventTitle: "Clique no Plano Emoção — R$ 67,00", eyebrow: "Para surpreender logo", delivery: "ATÉ 24 HORAS", popular: true,
+    features: ["Todos os benefícios do Plano Essencial", "Produção prioritária da sua música", "Duas versões para você escolher", "Página exclusiva para compartilhar o presente", "Atendimento prioritário durante a criação"], cta: "QUERO SURPREENDER EM 24H",
   },
   {
     name: "Inesquecível", price: "97,00", installments: "12", installmentValue: "9,84",
-    checkout: "https://lastlink.com/p/C55162329/", event: "checkout-plano-inesquecivel-97", eventTitle: "Clique no Plano Inesquecível — R$ 97,00", eyebrow: "A experiência completa", delivery: "até 3 horas",
-    features: ["Tudo do Plano Emoção", "PDF premium da letra", "Revisões previstas no plano", "Atendimento prioritário", "Experiência completa para presentear"], cta: "QUERO A MELHOR EXPERIÊNCIA",
+    checkout: "https://lastlink.com/p/C55162329/", event: "checkout-plano-inesquecivel-97", eventTitle: "Clique no Plano Inesquecível — R$ 97,00", eyebrow: "A experiência completa", delivery: "ATÉ 3 HORAS",
+    features: ["Todos os benefícios do Plano Emoção", "Produção com prioridade máxima", "PDF premium com a letra da música", "Revisões previstas para ajustar os detalhes", "Atendimento prioritário do início à entrega", "Experiência completa, pronta para presentear"], cta: "QUERO A MELHOR EXPERIÊNCIA",
   },
 ];
 
@@ -57,8 +57,9 @@ export default function Home() {
                 <div className="installment"><span>{plan.installments}x de</span><strong><small>R$</small>{plan.installmentValue}</strong></div>
                 <p>ou <b>R$ {plan.price}</b> à vista</p>
               </div>
-              <div className="delivery"><span>⚡</span><div><small>Entrega</small><b>{plan.delivery}</b></div></div>
-              <ul>{plan.features.map((feature) => <li key={feature}><span>✓</span>{feature}</li>)}</ul>
+              <div className="delivery"><span>⚡</span><div><small>SUA MÚSICA FICA PRONTA EM</small><b>{plan.delivery}</b></div></div>
+              <p className="benefits-title">Tudo o que você recebe:</p>
+              <ul>{plan.features.map((feature) => <li key={feature}><span>✓</span><b>{feature}</b></li>)}</ul>
               <a
                 className="checkout-button"
                 href={plan.checkout}
