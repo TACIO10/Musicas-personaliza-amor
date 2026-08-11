@@ -6,12 +6,12 @@ const plans = [
   },
   {
     name: "Emoção", price: "67,00", installments: "12", installmentValue: "6,80",
-    checkout: "https://lastlink.com/p/C9DED944A/", event: "checkout-plano-emocao-67", eventTitle: "Clique no Plano Emoção — R$ 67,00", eyebrow: "Para surpreender logo", delivery: "ATÉ 24 HORAS", popular: true,
+    checkout: "https://lastlink.com/p/C9DED944A/checkout-payment/", event: "checkout-plano-emocao-67", eventTitle: "Clique no Plano Emoção — R$ 67,00", eyebrow: "Para surpreender logo", delivery: "ATÉ 24 HORAS", popular: true,
     features: ["Todos os benefícios do Plano Essencial", "Produção prioritária da sua música", "Duas versões para você escolher", "Página exclusiva para compartilhar o presente", "Atendimento prioritário durante a criação"], cta: "QUERO SURPREENDER EM 24H",
   },
   {
     name: "Inesquecível", price: "97,00", installments: "12", installmentValue: "9,84",
-    checkout: "https://lastlink.com/p/C55162329/", event: "checkout-plano-inesquecivel-97", eventTitle: "Clique no Plano Inesquecível — R$ 97,00", eyebrow: "A experiência completa", delivery: "ATÉ 3 HORAS",
+    checkout: "https://lastlink.com/p/C55162329/checkout-payment/", event: "checkout-plano-inesquecivel-97", eventTitle: "Clique no Plano Inesquecível — R$ 97,00", eyebrow: "A experiência completa", delivery: "ATÉ 3 HORAS",
     features: ["Todos os benefícios do Plano Emoção", "Produção com prioridade máxima", "PDF premium com a letra da música", "Revisões previstas para ajustar os detalhes", "Atendimento prioritário do início à entrega", "Experiência completa, pronta para presentear"], cta: "QUERO A MELHOR EXPERIÊNCIA",
   },
 ];
