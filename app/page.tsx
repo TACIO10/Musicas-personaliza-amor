@@ -16,6 +16,8 @@ const plans = [
   },
 ];
 
+const displayedPlans = [plans[1], plans[0], plans[2]];
+
 const faqs = [
   ["A música é realmente personalizada?", "Sim. Cada música é criada com as informações compartilhadas no quiz: nomes, história, momentos especiais, emoções, mensagem e estilo musical."],
   ["Posso criar uma música para qualquer pessoa?", "Sim. Pode ser para marido, esposa, namorado(a), noivo(a) ou qualquer pessoa especial, em diferentes ocasiões."],
@@ -48,7 +50,7 @@ export default function Home() {
         </div>
 
         <div className="plans-grid">
-          {plans.map((plan) => (
+          {displayedPlans.map((plan) => (
             <article className={`plan ${plan.popular ? "popular" : ""}`} key={plan.name}>
               {plan.popular && <div className="popular-tag">★ MAIS ESCOLHIDO</div>}
               <p className="plan-eyebrow">{plan.eyebrow}</p>
