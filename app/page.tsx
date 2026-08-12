@@ -16,7 +16,7 @@ const plans = [
   },
 ];
 
-const displayedPlans = [plans[1], plans[0], plans[2]];
+const displayedPlans = [plans[0], plans[1], plans[2]];
 
 const faqs = [
   ["A música é realmente personalizada?", "Sim. Cada música é criada com as informações compartilhadas no quiz: nomes, história, momentos especiais, emoções, mensagem e estilo musical."],
